@@ -17,7 +17,7 @@ dependencies:
   basic_utils: ^5.8.2
   crypto: ^3.0.6
   file_selector: ^1.1.0
-  path_provider: ^2.1.6
+  path_provider: ^2.1.7
   qr_flutter: ^4.1.0
   camera: ^0.12.2
   zxing_lib: ^1.1.4
